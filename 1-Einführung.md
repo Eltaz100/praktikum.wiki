@@ -1,0 +1,3 @@
+# Einführung
+## Beschreibung unser Projekt
+Unser Projekt ermöglicht eine einfache Verwaltung für Online-Präsenzpraktikum  in Propra2. Studenten können sich zu Terminen einer Übung anmelden oder auch mehrere Kommilitonen mit sich in einer Gruppe anmelden. Tutoren können Zeitslots wählen an denen sie Zeit haben Gruppen zu betreuen und zu beaufsichtigen. Organisatoren können auf einfache Weise Übungen und Termine erstellen. Außerdem können sie nachträglich noch einige Änderungen vornehmen wie z.B. das verändern von Tutoren oder Gruppenmitgliedern, sowie Änderungen an Übungen vornehmen usw
