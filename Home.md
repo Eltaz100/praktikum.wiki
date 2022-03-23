@@ -1,4 +1,4 @@
-# Projekt mit @nino-salih @Cskorpion @balam-101
+# Projekt mit @TheBlack98 @Eltaz100 @Dysil100 @k9ne257 
 ## Starten des Systems
 
 Das Projekt benutzt docker sowie docker-compose beides sollte installiert sein.
